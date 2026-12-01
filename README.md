@@ -15,6 +15,7 @@ Tutaj publikujemy **bezpłatne narzędzia zdrowotne open source**. Działają lo
 - 🌐 [przyraszei.pl](https://przyraszei.pl/)
 - 📍 ul. Michała Barzyńskiego 6, 60-866 Poznań
 - ✉️ rejestracja@przyraszei.pl
+- 🔗 [Wszystkie profile kliniki – Instagram, Facebook, ZnanyLekarz, Booksy, Google Maps](https://melioo.com/przy-raszei)
 
 <sub>Narzędzia mają charakter edukacyjny i nie zastępują porady lekarskiej.</sub>
 
