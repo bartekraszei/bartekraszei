@@ -6,7 +6,7 @@ Tutaj publikujemy **bezpłatne narzędzia zdrowotne open source**. Działają lo
 
 ### Narzędzia
 
-**Przerwa 20-20-20 / 20-20-20 Break** (wersja 1.1.2) – wtyczka do Chrome, Edge, Opery i Firefoksa. Przypomina o przerwach dla oczu (zasada 20-20-20) i o przerwach ruchowych z ćwiczeniami przy pracy z komputerem. Ma tryb dziecka i poradnik ustawienia stanowiska pracy. Interfejs po polsku i po angielsku.
+**Przerwa 20-20-20 / 20-20-20 Break** (wersja 1.1.3) – wtyczka do Chrome, Edge, Opery i Firefoksa. Przypomina o przerwach dla oczu (zasada 20-20-20) i o przerwach ruchowych z ćwiczeniami przy pracy z komputerem. Ma tryb dziecka i poradnik ustawienia stanowiska pracy. Interfejs po polsku i po angielsku.
 
 - Strona wtyczki: https://bartekraszei.github.io/przerwa-20-20-20/ (English: https://bartekraszei.github.io/przerwa-20-20-20/en/)
 - Polityka prywatności: https://bartekraszei.github.io/przerwa-20-20-20/prywatnosc/
