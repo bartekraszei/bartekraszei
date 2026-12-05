@@ -16,8 +16,8 @@ Tutaj publikujemy **bezpłatne narzędzia zdrowotne open source**. Działają lo
 
 - 📍 ul. Michała Barzyńskiego 6, 60-866 Poznań
 - ✉️ rejestracja@przyraszei.pl
-
-Strona kliniki i jej pozostałe profile są podlinkowane w polach profilu obok.
+- 🔗 Wszystkie profile kliniki – Instagram, Facebook, ZnanyLekarz, Booksy, Google Maps: https://melioo.com/przy-raszei
+- 💻 GitLab: https://gitlab.com/bartekraszei · SourceForge: https://sourceforge.net/u/bartekraszei/profile/
 
 <sub>Narzędzia mają charakter edukacyjny i nie zastępują porady lekarskiej.</sub>
 
